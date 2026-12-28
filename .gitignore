@@ -3,3 +3,7 @@ dist/
 *.spec
 __pycache__/
 .last_sort_log.json
+
+target/
+
+/target/
